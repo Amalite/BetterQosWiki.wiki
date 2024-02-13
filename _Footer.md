@@ -1,0 +1,1 @@
+### Once you have both Unity and the 3D Software of your choice installed and set up, you can go onto using the [Qosmetics Unity Project](placeholder)!
