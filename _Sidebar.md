@@ -4,7 +4,7 @@
 * Getting Setup
   * [What You Need](https://github.com/Amalite/BetterQosWiki/wiki/What-You-Need)
   * [Installing Unity](https://github.com/Amalite/BetterQosWiki/wiki/Installing-Unity)
-  * [Opening the Qosmetics Project]()(NOT FINISHED)
+  * [Opening the Qosmetics Project](https://github.com/Amalite/BetterQosWiki/wiki/Opening-and-Using-the-Qosmetics-Project)
 
 * Making Your First Saber
   * [Types of Sabers and Blocks]()(NOT FINISHED)
