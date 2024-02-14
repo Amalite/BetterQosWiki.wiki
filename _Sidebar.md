@@ -7,7 +7,7 @@
   * [Opening the Qosmetics Project]()(NOT FINISHED)
 
 * Making Your First Saber
-  * [Types of Sabers and Blocks](NOT FINISHED)
+  * [Types of Sabers and Blocks]()(NOT FINISHED)
   * [Making a Model]()(NOT FINISHED)
   * [Using Unity]()(NOT FINISHED)
   * [Applying Materials]()(NOT FINISHED)
