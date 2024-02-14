@@ -16,3 +16,15 @@ CC, or Custom Colors, are the colors of the sabers, blocks, and walls that you c
 ScreenSpace is used to define textures that are "detached" from the model itself, seeming much more like the model in which it uses a ScreenSpace material as a ***window*** into a space where only the texture exists, moving where this ***"window"*** is changes what part of the texture is visible.
 
 <img src="https://github.com/Amalite/BetterQosWiki/assets/159964271/daeb2791-ab2d-4572-b168-59c75557d1f0" alt="A animated image showing two cubes rotating, one has a ScreenSpace material, while the other doesn't. Note how each cube looks as they rotate." width="500"/>
+
+### Bloom
+Bloom is the glow a material emits. Bloom is dynamic, and looks better compared to Fake Glow.
+- Bloom is automatically on in **PC Beat Saber**, but if you want to get Bloom on your Quest, you will need to have the mod [AnyTweaks](https://github.com/BunniKaitlyn/AnyTweaks) installed, and have the option for bloom turned on in the mod's settings.
+
+<img src="https://github.com/Amalite/BetterQosWiki/assets/159964271/4f342dd6-f811-40aa-a149-78eb2099d137" alt="An image showing two cubes, one cube has bloom, while the other doesn't." width="500"/>
+
+### Fake Glow
+Fake Glow is a particle aura that goes around the model to give the illusion of Bloom's glow, without actually being glow itself
+- You don't need any mods to see Fake Glow, but often it is found that Fake Glow works **worse** compared to Bloom, even if Bloom does impact performance.
+
+<img src="https://github.com/Amalite/BetterQosWiki/assets/159964271/89ba9717-712e-4f80-a1a5-fb63207394a8" alt="An image showing two cubes, one cube has No Fake Glow, whole the other does." width="500"/>
