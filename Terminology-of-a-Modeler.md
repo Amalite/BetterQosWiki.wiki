@@ -11,6 +11,9 @@ CC, or Custom Colors, are the colors of the sabers, blocks, and walls that you c
 
 > Note: Ignore the Sabers(SF) option if you play on Quest! This is for Saber Factory, a custom saber mod for **PC Only**, which is in itself it's own separate mod apart from Qosmetics that we aren't going over
 
+### Custom Trail
+Custom Trail means the trail of the saber is different from the original trail used in the vanilla game.
+- Typically, **every** saber has a custom trail, and while you can't change texture of the trail in-game, you can, however, change how white the trail is by adjusting the **Whitestep** value in the Qosmetics settings.
 
 ### ScreenSpace
 ScreenSpace is used to define textures that are "detached" from the model itself, seeming much more like the model in which it uses a ScreenSpace material as a ***window*** into a space where only the texture exists, moving where this ***"window"*** is changes what part of the texture is visible.
