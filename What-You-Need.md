@@ -2,7 +2,7 @@
 This page will tell you *everything* you need to get started on your way to making your very own stuff for Qosmetics!
 
 ## Unity
-Beat Saber is a game made in Unity, so if you want to make anything for it, like models that are used with Qosmetics (or Saber Factory if you play on PC!), then that means you'll need to get your hands dirty with Unity as well! You can learn about installing **the right version** of unity [here](placeholder).
+Beat Saber is a game made in Unity, so if you want to make anything for it, like models that are used with Qosmetics (or Saber Factory if you play on PC!), then that means you'll need to get your hands dirty with Unity as well! You can learn about installing **the right version** of unity [here](https://github.com/Amalite/BetterQosWiki/wiki/Installing-Unity).
 
 ## 3D Modeling Software
 
