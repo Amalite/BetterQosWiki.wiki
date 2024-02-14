@@ -3,7 +3,7 @@
 * [Terminology of a Modeler](https://github.com/Amalite/BetterQosWiki/wiki/Terminology-of-a-Modeler)
 * Getting Setup
   * [What You Need](https://github.com/Amalite/BetterQosWiki/wiki/What-You-Need)
-  * [Installing Unity]()(NOT FINISHED)
+  * [Installing Unity](https://github.com/Amalite/BetterQosWiki/wiki/Installing-Unity)
   * [Opening the Qosmetics Project]()(NOT FINISHED)
 
 * Making Your First Saber
