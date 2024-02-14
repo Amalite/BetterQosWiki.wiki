@@ -1,6 +1,8 @@
 ## I got Unity set up, what do I do next?
 Next, you're ready to work with the Qosmetics Unity Project *(Shortened to Qosmetics Project)*! You'll want to get the project from [here](https://github.com/Qosmetics/UnityProject), simply click **"Code"**, then **"Download Zip"** to download a copy of the project for you to work with!
 
+<img src="https://github.com/Amalite/BetterQosWiki/assets/159964271/a4d0ced4-e0a4-43b8-99bf-5ea78d18bacc" width="750">
+
 ### Put the Project in a special place and name it!
 Take the "UnityProject-master" folder out of the zip file, and **give it a name**! It can be anything you want, so go wild!
 
