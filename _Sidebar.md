@@ -8,6 +8,7 @@
 
 * Making Your First Saber
   * [Types of Sabers and Blocks]()(NOT FINISHED)
+  * [Coming Up With A Design]()(NOT FINISHED)
   * [Making a Model]()(NOT FINISHED)
   * [Using Unity]()(NOT FINISHED)
   * [Applying Materials]()(NOT FINISHED)
