@@ -7,7 +7,7 @@
   * [Opening the Qosmetics Project](https://github.com/Amalite/BetterQosWiki/wiki/Opening-and-Using-the-Qosmetics-Project)
 
 * Making Your First Saber
-  * [Types of Sabers and Blocks]()(NOT FINISHED)
+  * [Types of Sabers and Blocks](https://github.com/Amalite/BetterQosWiki/wiki/Types-of-Sabers-and-Blocks)(NOT FINISHED)
   * [Coming Up With A Design]()(NOT FINISHED)
   * [Making a Model]()(NOT FINISHED)
   * [Using Unity]()(NOT FINISHED)
