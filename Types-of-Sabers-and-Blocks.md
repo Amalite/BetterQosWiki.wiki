@@ -27,3 +27,13 @@ Batons are sabers that have a large handle, then suddenly become thin for the re
 <img src="https://github.com/Amalite/BetterQosWiki/assets/159964271/00e7ae8b-89bc-4b5b-b998-b9fa82b55647" width="500">
 
 # Types of Blocks
+
+## Standard
+Standard Blocks are blocks that have an identical shape to the default blocks seen in vanilla!
+
+<img src="https://github.com/Amalite/BetterQosWiki/assets/159964271/f3786476-3bec-438d-b715-e150148c5f1d" width="500">
+
+## Precision
+Precision blocks are much like standard blocks, but have a line or dot going right through the center, giving you a ruler to guide your sabers through when swinging
+
+<img src="https://github.com/Amalite/BetterQosWiki/assets/159964271/e9a48fc9-9261-4715-aac4-b962b973c240" width="500">
