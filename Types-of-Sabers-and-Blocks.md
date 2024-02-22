@@ -34,6 +34,6 @@ Standard Blocks are blocks that have an identical shape to the default blocks se
 <img src="https://github.com/Amalite/BetterQosWiki/assets/159964271/f3786476-3bec-438d-b715-e150148c5f1d" width="500">
 
 ## Precision
-Precision blocks are much like standard blocks, but have a line or dot going right through the center, giving you a ruler to guide your sabers through when swinging
+Precision Blocks are much like standard blocks, but have a line or dot going right through the center, giving you a ruler to guide your sabers through when swinging
 
 <img src="https://github.com/Amalite/BetterQosWiki/assets/159964271/e9a48fc9-9261-4715-aac4-b962b973c240" width="500">
