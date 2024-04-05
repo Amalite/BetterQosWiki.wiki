@@ -1,18 +1,19 @@
 ## Navigating around Blender can be confusing, thankfully, it's not that hard! 
 Here is where you'll learn the basics of how to navigate around Blender. You won't learn how to do everything here, just what you need to know to properly get to creating your model!
-* If you already know how to use Blender, you can [skip this step]().
+* If you already know how to use Blender, you can [skip this step](https://github.com/Amalite/BetterQosWiki/wiki/Creating-a-Model).
 
 ## Selecting Objects and Moving Your View
 Use **Left Click** to select objects and move **Gizmos** in your scene. **Middle Click** (Also known as pressing down the scroll wheel) to rotate, pan (while holding **Shift**) and zoom (while holding **Ctrl**)! And finally, **Right Click** to open your **context menu**! Context Menus are a list of options to choose from based on what you ***currently have selected***.
 
 ## Gizmos
-Gizmos are tools you can use within your scene to **translate, rotate, and scale** the objects within your scene, so let's get started with introducing ourselves to them!
+Gizmos are tools you can use within your scene to **translate, rotate, and scale** the objects within your scene, so let's get started with introducing ourselves to them! To access your tools, click on their respective icons on the left (or press **Shift + Space** to open up the tools list)!
+
+<img src="https://github.com/Amalite/BetterQosWiki/assets/159964271/b98e0826-d06f-4cfd-9d85-a7564b8c0a0a" width="100">
 
 ## Move
 <img src="https://github.com/Amalite/BetterQosWiki/assets/159964271/cab90787-716c-4eed-a6a6-fd4e1639f1ad" width="250">
 
-This is the **Move Gizmo**, you can use the **arrows** to move your object around the **3 axes**, the **squares** to move your object along one of the 3 **planes**, or the **white circle** to move around on all **3 axes at once**!! To access the gizmo, click the **Move Tool** on the left (or press **Shift + Space** to open up the tools list)!
-> You can also access the other gizmos this way!
+This is the **Move Gizmo**, you can use the **arrows** to move your object around the **3 axes**, the **squares** to move your object along one of the 3 **planes**, or the **white circle** to move around on all **3 axes at once**!! 
 
 <img src="https://github.com/Amalite/BetterQosWiki/assets/159964271/6a9ec256-8adb-446e-a0a2-27cd98d1778d" width="1000">
 
