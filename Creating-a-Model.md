@@ -2,7 +2,7 @@
 
 For tutorial purposes, we'll be making **a saber** with **Blender**. So if you're looking to create a wall or block first, you might want to translate some of these steps into making those, but if not, that's fine too! Just be sure to follow along as you create your saber!
 
-## If you already know how to use Blender, you'll find the next step [here]().
+## If you don't know how to use Blender, you can learn the basics [here](https://github.com/Amalite/BetterQosWiki/wiki/Using-Blender).
 ## Opening Blender and Setting Up Your Scene
 Time to open Blender and get started! Once you open Blender, you will see a splash screen pop up with a few options, you can either click outside of the box, or just click "General" under "New File"
 
