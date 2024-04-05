@@ -67,4 +67,5 @@ To make any specific changes to your object as a whole, such as transform it or 
 
 <img src="https://github.com/Amalite/BetterQosWiki/assets/159964271/d09a913b-2234-44c3-b4c6-a1b74dc0aaa9" width="500">
 
+***
 Once you've gotten accustomed to using Blender, you're ready to start [making some models](https://github.com/Amalite/BetterQosWiki/wiki/Creating-a-Model)!
