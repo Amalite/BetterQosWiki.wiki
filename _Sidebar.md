@@ -9,7 +9,7 @@
 * Making Your First Saber
   * [Types of Sabers and Blocks](https://github.com/Amalite/BetterQosWiki/wiki/Types-of-Sabers-and-Blocks)
   * [Coming Up With A Design](https://github.com/Amalite/BetterQosWiki/wiki/Coming-Up-With-A-Design)
-  * [Making a Model](https://github.com/Amalite/BetterQosWiki/wiki/Creating-a-Model)(NOT FINISHED)
+  * [Making a Model](https://github.com/Amalite/BetterQosWiki/wiki/Creating-a-Model)(PARTLY FINISHED)
   * [Using Unity]()(NOT FINISHED)
   * [Applying Materials]()(NOT FINISHED)
   * [Animating!]()(NOT FINISHED)
