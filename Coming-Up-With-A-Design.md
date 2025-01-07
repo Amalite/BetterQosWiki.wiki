@@ -37,3 +37,6 @@ This step might be the trickiest of them all if you **aren't good at drawing**, 
 ***
 
 Once you have the entire layout of your design ready, you'll finally be ready to [start modeling](https://github.com/Amalite/BetterQosWiki/wiki/Creating-a-Model)!
+
+> [!TIP]
+> If you're having trouble coming up with ideas, check out the **[requests channel](https://discord.com/channels/691791384922816594/693283883998904460)** in the [Qosmetics Discord Server](https://discord.gg/JNuFC7XMTk)!
