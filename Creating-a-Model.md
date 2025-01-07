@@ -23,6 +23,9 @@ Don't worry! You can create them again later, but not having them in your scene 
 
 <img src="https://github.com/user-attachments/assets/0c846ea8-8c82-4e42-a3d2-981ac9203ff1" width="1000">
 
+<br/>
+<br/>
+
 ## Step 2
 ### Add the template model, and move it to a good spot
 In order to make your saber the right size, you need a template to get the size off of!
@@ -38,3 +41,40 @@ In Blender, click `File>Import>FBX`. This will open a window showing your files.
 
 > [!TIP]
 > As a general rule of thumb, **_don't use the template in your saber_** unless you modify it in a significant way. **Try to be original!**
+
+<br/>
+<br/>
+
+## Step 3
+### Create a cylinder, and transform it into a handle
+Click `Add>Mesh>Cylinder` to create a cylinder in your scene, and then, opening the `Add Cylinder` dropdown box, move around the sliders for **height**, **radius**, **location**, and **rotation** until the cylinder is the **right size** to be your saber's **handle**!
+> [!IMPORTANT]
+> If you **accidentally click away** from the dropdown box, you'll can still change ***most*** of these values! Just use the **Move**, **Scale**, and **Rotate** tools!
+<img src="https://github.com/user-attachments/assets/cf3f6c3e-28a2-412f-a46f-043897bd2bd2" width="750">
+
+> [!CAUTION]
+> Be careful with changing the **Vertices** value! This determines **how many sides your cylinder will have**; the higher the number, the more sides. While this may seem good to turn up to as high as possible, **high values can seriously impact performance**. Keep it to the default **32** or even **16**! We'll show you a neat trick for making your models appear smooth later.
+
+<br/>
+<br/>
+
+## Step 4
+### Make the blade by extruding the front of the cylinder
+Going into the **Modeling Tab**, select one side of a cylinder's **vertices**, and select the **Extrude Tool**, with it, move the yellow circle just a bit to extrude the vertices, then, selecting the **Scale** Tool, **shrink the vertices** until you have the **blade's width** that you want to have
+> [!NOTE]
+> Before **using the Scale tool**, open the dropdown box when extruding and set the newly created vertices' positions to `0`, this will move your created verts to the same exact spot where the original vertices are. This will prevent a **"slope"** being created when you then shrink them!
+
+<img src="https://github.com/user-attachments/assets/d9cb7e50-ccbd-4dcd-8f7e-dc81166c520b" width="750">
+<img src="https://github.com/user-attachments/assets/30412f04-f9a5-48ea-84e5-5accd7aebf63" width="750">
+
+Then, use the **Extrude Tool** again to make the length of the blade. If you want, you can repeat this step over and over to achieve a "Police Baton"-like design, with the blade getting incrementally thinner towards the end, or skip the note step to create a **needle blade**!
+
+<br/>
+
+> [!TIP]
+> ### Shortcuts!
+> To speed up production, you can use `C` to enter **Circle Select** mode, allowing you to select vertices with a circular selection tool. Then, press `E` to use the **Extrude Tool**, **click without moving your mouse** to keep them in the same spot, and then `S` to use the **Scale Tool** to shrink them down before pressing `E` again to extrude outwards!
+>
+> *If all of that sounds too complex for you, that's **OK**, just watch this video to simplify things down!*
+> 
+> https://github.com/user-attachments/assets/4e44f42a-9b4c-46dc-8d87-48cecc872eb1
