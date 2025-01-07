@@ -7,6 +7,8 @@ It's easy to get ahead of yourself when it comes to modeling, but you'll often h
 > A Standard-Needle-Reversed Needle with a ring, with a text ring reading "Beat Saber" twice in wingdings, and a galaxy Screenspace handle with frensel.
 
 In order to keep your thoughts organized while making your model, it's recommended to **come up with a design first!** Here we'll go over the basic key things to think about when designing.
+> [!TIP]
+> If you're having trouble coming up with ideas, check out the **[requests channel](https://discord.com/channels/691791384922816594/693283883998904460)** in the [Qosmetics Discord Server](https://discord.gg/JNuFC7XMTk)!
 ***
 
 ## Saber, Block, or Wall?
@@ -37,6 +39,3 @@ This step might be the trickiest of them all if you **aren't good at drawing**, 
 ***
 
 Once you have the entire layout of your design ready, you'll finally be ready to [start modeling](https://github.com/Amalite/BetterQosWiki/wiki/Creating-a-Model)!
-
-> [!TIP]
-> If you're having trouble coming up with ideas, check out the **[requests channel](https://discord.com/channels/691791384922816594/693283883998904460)** in the [Qosmetics Discord Server](https://discord.gg/JNuFC7XMTk)!
