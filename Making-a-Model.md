@@ -12,6 +12,7 @@ From there, you'll have full access to Blender's tools we'll use to make models!
 
 <img src="https://github.com/Amalite/BetterQosWiki/assets/159964271/ba574200-5709-4bd7-8eae-79bfb49a8e86" width="1000">
 
+> [!NOTE]
 > If you see anything here that you don't find on your version of Blender, you might not be on the version I use (4.1), or I have an **addon** you can get online! For the sake of simplicity, we won't go over anything that requires an addon or extension to Blender that isn't already built-in.
 
 ***
@@ -49,7 +50,7 @@ In Blender, click `File>Import>FBX`. This will open a window showing your files.
 ### Create a cylinder, and transform it into a handle
 Click `Add>Mesh>Cylinder` to create a cylinder in your scene, and then, opening the `Add Cylinder` dropdown box, move around the sliders for **height**, **radius**, **location**, and **rotation** until the cylinder is the **right size** to be your saber's **handle**!
 > [!IMPORTANT]
-> If you **accidentally click away** from the dropdown box, you'll can still change ***most*** of these values! Just use the **Move**, **Scale**, and **Rotate** tools!
+> If you **accidentally click away** from the dropdown box, you can still change ***most*** of these values! Just use the **Move**, **Scale**, and **Rotate** tools!
 <img src="https://github.com/user-attachments/assets/cf3f6c3e-28a2-412f-a46f-043897bd2bd2" width="750">
 
 > [!CAUTION]
@@ -78,3 +79,44 @@ Then, use the **Extrude Tool** again to make the length of the blade. If you wan
 > *If all of that sounds too complex for you, that's **OK**, just watch this video to simplify things down!*
 > 
 > https://github.com/user-attachments/assets/4e44f42a-9b4c-46dc-8d87-48cecc872eb1
+
+## Step 5
+### Making a ring
+This step is about as easy as **Step 3**. Going back to the **Layout Tab**, create a Torus through `Add>Mesh>Torus`, and using the dropdown box, change the **Major Radius**, **Minor Radius**, **Location**, and **Rotation** until the newly created ring is positioned at the end of the handle, and the start of the blade.
+> [!NOTE]
+> **Major Radius** changes the overall **size** of the ring, while **Minor Torus** changes the **thickness** of the ring.
+
+<img src="https://github.com/user-attachments/assets/fad586dd-0fdf-4b99-8469-b684357dedb5" width="750">
+
+## Step 6
+### Material slots and Shading setup!
+Select both the **saber** and the **ring**, right click to open the **context menu**, and select `Shade Smooth`
+
+<img src="https://github.com/user-attachments/assets/88426ae8-fbe8-4d93-9da2-4c8233e4dcad" width="500">
+
+This will make your model appear **smooth**, making each face of the model have smooth lighting with nearby faces instead of the flat lighting it has by default.
+<img src="https://github.com/user-attachments/assets/7c8ab0a4-22fe-4311-a283-c9a004667cba" width="500">
+
+> [!TIP]
+> If you ever want to go back to flat shading, just click **Shade Flat** in the context menu!
+
+### Next, we'll set **Material Slots**
+To do this, go to the **Properties** window, select the Material tab, and then, while having **just** the saber selected, click the `+` sign twice. This will create 2 Material Slots to use later on that we now have to set up.
+
+<img src="https://github.com/user-attachments/assets/c7abec94-5cba-4ccd-9376-ec8d6cc190f2" width="250">
+
+<br/>
+<br/>
+
+Now go into the **Modeling Tab** and change the Viewport Shading mode to Wireframe. **Select the vertices** for the **blade** of the saber, and click `Assign` on the **Properties** window. This will set the first Material Slot to be used by the **blade** of the saber. Now do the same with the saber's **handle**, using the second **Material Slot**!
+
+<img src="https://github.com/user-attachments/assets/9ed73750-8423-42fa-bdd6-e35d44112a0c" width="750">
+
+> [!NOTE]
+> To test your material slots, make two different materials and set them to these two different slots, by clicking the material icon below the material slot list, or by clicking the `New Material` button, and then changing the `Base Color` to something easily visible.
+>
+> <img src="https://github.com/user-attachments/assets/6d89accd-755b-4c44-8cb5-0895d0dd082a" width="250">
+>
+> Then change your Viewport Shading mode to Material Preview.
+>
+> <img src="https://github.com/user-attachments/assets/2ba3b86a-8d27-4e72-b657-2b76d925e1f4" width="750">
