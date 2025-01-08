@@ -80,6 +80,9 @@ Then, use the **Extrude Tool** again to make the length of the blade. If you wan
 > 
 > https://github.com/user-attachments/assets/4e44f42a-9b4c-46dc-8d87-48cecc872eb1
 
+<br/>
+<br/>
+
 ## Step 5
 ### Making a ring
 This step is about as easy as **Step 3**. Going back to the **Layout Tab**, create a Torus through `Add>Mesh>Torus`, and using the dropdown box, change the **Major Radius**, **Minor Radius**, **Location**, and **Rotation** until the newly created ring is positioned at the end of the handle, and the start of the blade.
@@ -120,3 +123,32 @@ Now go into the **Modeling Tab** and change the Viewport Shading mode to Wirefra
 > Then change your Viewport Shading mode to Material Preview.
 >
 > <img src="https://github.com/user-attachments/assets/2ba3b86a-8d27-4e72-b657-2b76d925e1f4" width="750">
+
+> [!IMPORTANT]
+> **Don't worry about making your materials in Blender!** We'll be doing all of that in Unity, since exporting materials in Blender comes with *a lot of drawbacks*, mainly the fact that you're **unable to set Custom Colors in Blender**. You'll have the chance to do that in Unity!
+>
+> If a part of your saber *doesn't* use Custom Colors, then it's still good to worry about materials and shading later on **in Unity**. For now, it's a step too complicated to get into here. 
+
+<br/>
+<br/>
+
+## Step 7
+### Finish up your model, name the parts to the model, and export!
+You're almost done! Now all that's left is to finish up whatever you have left to do on your saber, group your parts together, and export the saber to put into Unity.
+
+First, it is *generally good practice* to name the parts of your saber. To do this, **double click** the name of the saber part in your **Hierarchy window**, and type in the name you want for that part of the saber and press `Enter` or click away to confirm.
+
+<img src="https://github.com/user-attachments/assets/454798fe-00d4-48db-89fe-3cd108b711a3" width="250">
+
+Next, we're going to **parent** the ring to the saber. To do this, first **select first the ring**, then the **saber**. Then after pressing `Right Click`, click `Parent>Object` to parent the ring to the saber.
+
+<img src="https://github.com/user-attachments/assets/a84237fb-d01a-4c82-8e94-ef3003740a15" width="750">
+
+> [!IMPORTANT]
+> "Parenting" is the act of letting the **Location**, **Rotation**, and **Scale** of the Parent object also be replicated on the Child object. *It's not exactly necessary to do before exporting*, but doing so would make importing and placing your models into Unity **a bit easier to do**.
+
+Finally comes exporting the saber itself. To do this, click `File>Export>FBX(.fbx)` (you can also export as an OBJ, either works). This will open a file browser window, similar to all the way back in **Step 1**. Find a good place to export your saber, and give it a name! Next, make sure your saber in all of it's parts are selected, turn on `Selected Objects` to export **just** the objects you have selected, and click `Mesh` in **Object Types**. This will *not only* make it so Blender will **only export the objects you have selected**, and then **only export the objects that are Meshes**, which your saber is.
+
+<img src="https://github.com/user-attachments/assets/5895437f-0592-4387-a518-576e0351e2ad" width="750">
+
+### After that, just click `Export FBX`, and **you're done!** You just made your very own saber model, and now you're ready to put it into [Unity to turn it into a functional Whacker to use in Beat Saber]().
