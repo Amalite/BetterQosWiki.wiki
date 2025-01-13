@@ -6,7 +6,7 @@ Beat Saber is a game made in Unity, so if you want to make anything for it, like
 
 ## 3D Modeling Software
 
-How are you going to make models without 3D Modeling Software? Applicatons like **Blender** or **Autodesk Maya** are *essential* to have in any modeler's toolkit. Without them, you won't be able to create your masterpiece!
+How are you going to make models without 3D Modeling Software? Applications like **Blender** or **Autodesk Maya** are *essential* to have in any modeler's toolkit. Without them, you won't be able to create your masterpiece!
 
 The best (and free) option of them all is **Blender**, which you can download from [here](https://www.blender.org/download/), or, if you have Steam installed on your computer, and always want the latest versions of Blender, you can download the Steam version from [here](https://store.steampowered.com/app/365670/Blender/).
 
